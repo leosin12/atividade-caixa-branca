@@ -38,12 +38,10 @@ Os grafos abaixo foram feitos sobre o código original para `calcularAcrescimo(.
 - **Convenções:** losangos indicam decisões (`if`, `switch`, `for`), retângulos indicam instruções/retornos e setas tracejadas indicam desvios de exceção.
 
 - **Grafo 1 — `calcularAcrescimo(...)`:**  
-  ![Grafo de Fluxo — calcularAcrescimo]
+  ![Grafo de Fluxo — calcularAcrescimo](diagramas/Grafo-de-Fluxo-de-Controle---calcularAcrescimo.png)
 
 - **Grafo 2 — `processar(...)`:**  
-  ![Grafo de Fluxo — processar]
-
-  [](diagramas/Diagrama.png)
+  ![Grafo de Fluxo — processar](diagramas/Grafo-de-Fluxo-de-Controle---precessar.png)
 
 ---
 
